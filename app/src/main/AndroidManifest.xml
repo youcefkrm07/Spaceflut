@@ -42,6 +42,8 @@
         <activity android:name=".app.ui.setting.search.SearchActivity" />
         <activity android:name=".app.ui.info.AppInfoActivity" />
 
+        <activity android:name=".app.ui.xposed.XposedModulesActivity" />
+
         <activity
             android:name=".app.ui.main.ShortcutActivity"
             android:excludeFromRecents="true"

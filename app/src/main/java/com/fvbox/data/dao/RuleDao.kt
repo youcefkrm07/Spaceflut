@@ -33,4 +33,7 @@ interface RuleDao {
 
     @Query("delete from rule where pkg=:pkg and userID=:userID and type=:type")
     fun removeStateRule(pkg: String, userID: Int, type: Int)
+
+    @Query("select * from rule where userID=:userID and type=:type")
+    fun getRulesByType(userID: Int, type: Int): List<RuleBean>
 }

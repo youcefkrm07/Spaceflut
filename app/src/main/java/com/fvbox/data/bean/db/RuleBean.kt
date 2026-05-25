@@ -34,4 +34,6 @@ object RuleState {
     const val VISIBLE_APP = 204
     const val DISABLE_NETWORK = 205
     const val ANTI_CRASH = 206
+
+    const val XPOSED_MODULE = 300
 }

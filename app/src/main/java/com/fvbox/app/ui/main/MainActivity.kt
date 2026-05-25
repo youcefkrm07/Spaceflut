@@ -22,6 +22,7 @@ import com.fvbox.app.ui.local.AppInstallReceiver
 import com.fvbox.app.ui.local.LocalAppActivity
 import com.fvbox.app.ui.setting.PreferenceActivity
 import com.fvbox.app.ui.tab.UserSelectActivity
+import com.fvbox.app.ui.xposed.XposedModulesActivity
 import com.fvbox.databinding.ActivityMainBinding
 import com.fvbox.databinding.ViewMainHeaderBinding
 import com.fvbox.util.property.viewBinding
@@ -129,7 +130,7 @@ class MainActivity : BaseActivity() {
 
 
             R.id.main_xposed -> {
-                showSnackBar(getString(R.string.developering))
+                XposedModulesActivity.start(this, currentUserID)
             }
 
             R.id.main_exit_app -> {
